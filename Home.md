@@ -1,4 +1,7 @@
 ## The uNode v1.1 Reference
+
+> The uNode is an experimental board from [TLab.gr](https://www.tlab.gr), you can read more on the [project page](https://www.tlab.gr/projects/μnode-project/)
+
 <img src="https://raw.githubusercontent.com/Tlabio/arduino-unode/master/docs/unode-large.jpg" />
 
 ### Manual Sections

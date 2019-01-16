@@ -8,3 +8,4 @@
 * [[3. Troubleshooting]]
 * [[4. Configuration Reference]]
 * [[5. API Reference]]
+* [[6. Extra Libraries]]
